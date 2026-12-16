@@ -1,111 +1,39 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Gokul Sanjay, Data Science and AI at IIT Bhilai. ASCII portrait with the note: this is me">
 
-<img src="assets/header.svg" alt="Gokul Sanjay Reddy, AI-ML Enthusiast, IIT Bhilai" width="100%">
+<img src="assets/ticker.svg" width="100%" alt="Python, Pandas, NumPy, scikit-learn, Flask, FastAPI, Streamlit, Matplotlib, Git">
 
-<br>
+<img src="assets/work.svg" width="100%" alt="My work">
 
-<a href="https://www.linkedin.com/in/gokulsanjayreddychatrala/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28"></a>&nbsp;
-<a href="https://x.com/gsrposts"><img src="assets/badges/x.svg" alt="X" height="28"></a>&nbsp;
-<a href="https://www.instagram.com/gokulsanjayreddy"><img src="assets/badges/instagram.svg" alt="Instagram" height="28"></a>&nbsp;
-<a href="https://gokulsanjayreddy.github.io/"><img src="assets/badges/portfolio.svg" alt="Portfolio" height="28"></a>
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[AutoInsight](https://github.com/gokulsanjayreddy/AutoInsight)** · [live app](https://autoinsight-gokulsanjay.streamlit.app/) | Upload a CSV and get column types, a data profile and interactive charts | Python, Streamlit, Pandas |
+| **[Crop Recommendation](https://github.com/gokulsanjayreddy/crop-recommendation-system)** | Prototype that ranks the top three crops, built on synthetic data | Python, FastAPI, scikit-learn |
+| **[Concepts of Physics](https://github.com/gokulsanjayreddy/Concepts_of_physics)** | Helps students learn core physics ideas | Python, Flask, HTML, CSS |
+| **[Data Analysis & Visualization](https://github.com/gokulsanjayreddy/Data_Analysis-Visualization_libraries)** | Practice notebooks for Python data libraries | Jupyter, Python |
 
-</div>
+Also: HTML & CSS Basics, DevLabs 2.0 (open source with OpenLake, IIT Bhilai) and GitStartedWithUs v2.
 
----
+<img src="assets/checker.svg" width="100%" alt="">
 
-## About
+<img src="assets/stack.svg" width="100%" alt="What I use">
 
-I am a student at the Indian Institute of Technology Bhilai, working on machine learning, data analysis and task automation. I like building tools that remove repetitive work and turn raw data into something people can use.
+![Python](https://img.shields.io/badge/Python-fff?style=for-the-badge&logo=python&logoColor=000) ![NumPy](https://img.shields.io/badge/NumPy-000?style=for-the-badge&logo=numpy&logoColor=fff) ![Pandas](https://img.shields.io/badge/Pandas-000?style=for-the-badge&logo=pandas&logoColor=fff) ![scikit-learn](https://img.shields.io/badge/scikit--learn-fff?style=for-the-badge&logo=scikitlearn&logoColor=000) ![Matplotlib](https://img.shields.io/badge/Matplotlib-000?style=for-the-badge&logo=plotly&logoColor=fff) ![Flask](https://img.shields.io/badge/Flask-000?style=for-the-badge&logo=flask&logoColor=fff) ![FastAPI](https://img.shields.io/badge/FastAPI-fff?style=for-the-badge&logo=fastapi&logoColor=000) ![Streamlit](https://img.shields.io/badge/Streamlit-000?style=for-the-badge&logo=streamlit&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=fff) ![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=fff) ![Jupyter](https://img.shields.io/badge/Jupyter-000?style=for-the-badge&logo=jupyter&logoColor=fff) ![Git](https://img.shields.io/badge/Git-fff?style=for-the-badge&logo=git&logoColor=000) ![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=fff)
 
-- Currently building my ML and data science foundation at IIT Bhilai
-- Focused on Python data libraries, Streamlit and Flask apps, and end-to-end ML pipelines
-- Open to collaboration on Python, ML and web projects
+<img src="assets/ask.svg" width="100%" alt="Ask something about me">
 
----
+```console
+gokul@iitbhilai:~$ whoami
+Gokul Sanjay Reddy Chatrala, B.Tech Data Science & AI, IIT Bhilai, class of 2029
 
-## Tech Stack
+gokul@iitbhilai:~$ cat now.txt
+Building machine learning and data science skills
 
-### Languages
-
-<img src="assets/badges/python.svg" alt="Python" height="28">&nbsp;
-<img src="assets/badges/html5.svg" alt="HTML5" height="28">&nbsp;
-<img src="assets/badges/css3.svg" alt="CSS3" height="28">
-
-### Libraries and Frameworks
-
-<img src="assets/badges/numpy.svg" alt="NumPy" height="28">&nbsp;
-<img src="assets/badges/pandas.svg" alt="Pandas" height="28">&nbsp;
-<img src="assets/badges/matplotlib.svg" alt="Matplotlib" height="28">&nbsp;
-<img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="28">&nbsp;
-<img src="assets/badges/streamlit.svg" alt="Streamlit" height="28">&nbsp;
-<img src="assets/badges/fastapi.svg" alt="FastAPI" height="28">&nbsp;
-<img src="assets/badges/flask.svg" alt="Flask" height="28">
-
-### Tools and Platforms
-
-<img src="assets/badges/git.svg" alt="Git" height="28">&nbsp;
-<img src="assets/badges/github.svg" alt="GitHub" height="28">&nbsp;
-<img src="assets/badges/jupyter.svg" alt="Jupyter" height="28">
-
----
-
-## Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**AutoInsight**](https://github.com/gokulsanjayreddy/AutoInsight) | Automated data analyst. Upload a CSV and get a full exploratory analysis as individual charts, exportable as PNG or a single ZIP. [Live app](https://autoinsight-gokulsanjay.streamlit.app/) | `Python` `Streamlit` `Pandas` `Matplotlib` `Seaborn` |
-| [**Crop Recommendation System**](https://github.com/gokulsanjayreddy/crop-recommendation-system) | Two-stage ML pipeline that ranks the top three most profitable crops for a farmer using soil, location and season history. Prototype built on synthetic data. | `Python` `scikit-learn` `FastAPI` `SQLite` |
-| [**Concepts of Physics**](https://github.com/gokulsanjayreddy/Concepts_of_physics) | Website that helps students understand physics through interactive content. | `Python` `Flask` `HTML` `CSS` |
-| [**Data Analysis and Visualization**](https://github.com/gokulsanjayreddy/Data_Analysis-Visualization_libraries) | Practice notebooks covering the core Python data science libraries. | `Python` `Jupyter` `NumPy` `Pandas` `Matplotlib` |
-| [**Portfolio**](https://github.com/gokulsanjayreddy/gokulsanjayreddy.github.io) | Personal portfolio website. [Visit](https://gokulsanjayreddy.github.io/) | `HTML` `CSS` |
-
----
-
----
-
-## 👨‍💻CODING ACTIVITY
-
-<!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-120.89%20thousand%20lines%20of%20code-blue?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                20 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
-🌆 Daytime                114 commits         ████████░░░░░░░░░░░░░░░░░   31.93 % 
-🌃 Evening                195 commits         ██████████████░░░░░░░░░░░   54.62 % 
-🌙 Night                  28 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   48 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-Tuesday                  101 commits         ███████░░░░░░░░░░░░░░░░░░   28.29 % 
-Wednesday                39 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-Thursday                 44 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
-Friday                   42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Saturday                 49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-Sunday                   34 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+gokul@iitbhilai:~$ cat collab.txt
+Open to Python, ML, web and open source projects
 ```
 
+<img src="assets/checker.svg" width="100%" alt="">
 
-**I Mostly Code in Python** 
+<img src="assets/hi.svg" width="100%" alt="Say hi">
 
-```text
-Python                   4 repos             ██████████░░░░░░░░░░░░░░░   40.00 % 
-HTML                     3 repos             ████████░░░░░░░░░░░░░░░░░   30.00 % 
-Jupyter Notebook         2 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-TypeScript               1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/gokulsanjayreddy/gokulsanjayreddy/main/assets/bar_graph.png)
-
-
- Last Updated on 01/11/2026 02:45:12 UTC
-<!--END_SECTION:waka-->
-
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-fff?style=for-the-badge&logo=githubpages&logoColor=000)](https://gokulsanjayreddy.github.io/) [![Gmail](https://img.shields.io/badge/Gmail-000?style=for-the-badge&logo=gmail&logoColor=fff)](https://mail.google.com/mail/?view=cm&fs=1&to=gokulsanjayreddy@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/gokulsanjayreddychatrala/) [![X](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=fff)](https://x.com/gsrposts) [![Instagram](https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/gokulsanjayreddy)
