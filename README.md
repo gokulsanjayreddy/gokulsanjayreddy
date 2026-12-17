@@ -1,4 +1,6 @@
-<img src="assets/header.svg" width="100%" alt="Gokul Sanjay, Data Science and AI at IIT Bhilai. ASCII portrait">
+<a href="https://gokulsanjayreddy.github.io/" target="_blank">
+  <img src="assets/header.svg" width="100%" alt="Gokul Sanjay, Data Science and AI at IIT Bhilai. ASCII portrait">
+</a>
 
 <img src="assets/work.svg" width="100%" alt="My work">
 <table width="100%">
